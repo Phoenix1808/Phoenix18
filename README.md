@@ -1,285 +1,129 @@
-<!-- ╔═══════════════════════════════════════════════════════════════╗ -->
-<!-- ║                       PHOENIX1808                              ║ -->
-<!-- ║         Android • Full-Stack • Web3 • Systems Engineer         ║ -->
-<!-- ╚═══════════════════════════════════════════════════════════════╝ -->
+### Divyansh Goyal
 
-<div align="center">
+<img src="whoami.svg" alt="ASCII-art portrait of Divyansh Goyal" width="260" align="right" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0F1F,50:5EA8FF,100:A78BFA&height=220&section=header&text=Phoenix1808&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Android%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Web3%20%E2%80%A2%20Systems&descAlignY=55&descSize=18" width="100%"/>
+I'm an Android engineer and the **Android Lead at GDG on Campus JSS**, where I lead the Android track for our
+student developer community. I'm a third-year B.Tech student, and most of my work sits where Android
+internals meet security and AI: how apps behave under the hood, how they break, and how to keep AI agents
+that operate phones under control.
 
-<a href="https://github.com/Phoenix1808">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=5EA8FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Divyansh+Goyal+%F0%9F%91%8B;I+build+systems+that+scale%2C+break+and+evolve;Android+%E2%80%A2+Backend+%E2%80%A2+Web3+%E2%80%A2+Real-time;Third-year+B.Tech.+Real-world+projects+only." alt="Typing SVG" />
-</a>
+I contribute to Android open source (AnkiDroid, detekt, LibreTube) and publish the tools I build when they
+can help someone else.
 
-<br><br>
-
-<a href="https://github.com/Phoenix1808"><img src="https://komarev.com/ghpvc/?username=Phoenix1808&label=Profile%20views&color=5EA8FF&style=for-the-badge" /></a>
-<a href="https://www.linkedin.com/in/divyansh-goyal-002a07309"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:goyaldivyansh1111@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-
-</div>
+<br clear="right" />
 
 ---
 
-## 👋 About me
-
-🚀 A **3rd-year B.Tech** student building real-world scalable systems across **Android, Backend, and Web3**.
-
-I don't ship features — I ship **systems that communicate, scale, and evolve.**
-
-- 📱 Frontend engineered for production usage, not demos
-- ⚙️ Backends designed around data flow, reliability, and performance
-- 🌐 Blockchain used as a **source of truth**, not a buzzword
-- 📡 Real-time systems powered by event-driven architecture
-
----
-
-## 🏆 What makes me different
-
-| | |
-|---|---|
-| ⚡ | Built **real-time multiplayer** Android systems |
-| 🔗 | Shipped **Web3 with production-style** architecture |
-| ☸️ | Authored a published **Kubernetes attack-path** CLI |
-| 🧠 | Apply **DSA (Graphs, BFS, DFS, Dijkstra)** in real codebases |
-| 📊 | Built **CloudGauge** — a GitHub App — entirely from scratch |
-| 🎙️ | Shipped **voice-first AI** with Agora ConvoAI + Cartesia + Gemini |
-
----
-
-
----
-
-### 🌌 AuraPulse — *Voice-first AI wellness companion*
-> *Catches burnout before it catches you.*
-
-A native Android app for India's 300 million students and young professionals. A 2-minute daily voice conversation with an AI extracts mood, energy, and stress signals; an on-device burnout-prediction engine spots dangerous trajectories and fires personalised nudges **before** crisis.
-
-- 🎙️ Real-time voice via **Agora ConvoAI + Cartesia STT/TTS + Gemini 2.0 Flash**
-- 💬 Typed Chat fallback with keyword-aware scripted mode (so the demo never dies)
-- 🧠 Pure-Kotlin burnout engine — 14-day weighted scoring, runs offline
-- 🎨 Aura Orb hero visual (custom View, breathing + color-shifting)
-- 🔒 Privacy by construction — no account, no cloud sync, audio never persisted
-- 🌗 DayNight theming, mirrored light + dark tokens across every surface
-
-`Kotlin` · `XML + ViewBinding` · `Hilt` · `Room` · `MPAndroidChart` · `Retrofit` · `Agora SDK` · `Flask backend on Render`
-
----
-
-### ⚡ CloudGauge — *"ESLint for Cloud Costs"*
-> Real-time cloud cost intelligence inside your code editor
-
-- 🧠 AST-based cloud usage detection from source
-- 💰 Pre-deployment cost estimation (prevents bill shocks)
-- 🔍 PR-level cost analysis via GitHub bot — [@cloudgauge-bot](https://github.com/apps/cloudgauge-bot)
-- 🔗 Web3-anchored tamper-proof cost logs (Sepolia)
-- 📊 Developer-focused optimisation suggestions
-
----
-
-### 🛡️ SentinelMesh — *AI Model Security Scanner*
-> Trustless AI auditing platform
-
-- 🔍 Detects model vulnerabilities & poisoning risks
-- 📦 Reports stored on IPFS
-- 🔗 Anchors scan proofs on blockchain
-- 🧾 Immutable AI audit trail (model hash + scan hash)
-
----
-
-### ☸️ VectorNetes — *Kubernetes Attack Path Visualizer*
-> CLI for cluster security & attack-path detection
-
-- 🧠 Graph algorithms (BFS, DFS, Dijkstra)
-- 🔗 Privilege escalation path detection
-- 💥 Blast radius calculation
-- 🛡️ CVE (NVD) integration for vulnerability mapping
-- 📦 Published as [**k8s-av** on npm](https://www.npmjs.com/package/k8s-av)
-
----
-
-### 🎮 CrewOrCrook — *Real-time multiplayer Android game*
-
-- 📡 Socket.IO real-time communication
-- 🗺️ Google Maps live player tracking
-- ⚔️ Kill, report, roles system
-- ⚙️ Node.js + Redis + MongoDB backend
-- 🔄 Real-time sync across multiple devices
-
----
-
-### 💸 ChainPay Verify — *Web3 payment gateway*
-
-- 💳 Smart-contract-based payment logging
-- 📡 Event-driven backend listener (ethers.js)
-- 📊 MongoDB transaction tracking
-- 🔐 Trustless payment verification
-
----
-
-### 🏠 HostelEase — *Full-stack hostel management*
-
-- 🔐 JWT Auth + role-based access
-- 📱 Android frontend (MVVM + Retrofit)
-- ⚙️ Real-deployed backend APIs
-- 🔄 Auto-login + token handling
-
----
-
-### 📊 RookNomics — *Finance Android app*
-
-- 📈 Charting (MPAndroidChart)
-- 📰 News + Learn modules
-- 🔄 API-driven UI
-- 🎯 Clean XML-based UI
-
----
-
-### 🧪 CrashTrace — *Android crash-tracking SDK*
-
-- 📉 Automatic crash tracking + session analytics
-- 📱 Screen lifecycle tracking
-- 📦 Modular SDK architecture
-- 🔗 Published on [jitpack.io](https://jitpack.io/#Phoenix1808/CrashTrace)
-
----
-
-### 🌐 SyncScribe (WIP) — *Real-time collaborative editor*
-
-- 🧠 Live collaboration system (Google Docs-style)
-- 📡 Socket-driven real-time sync
-- ⚙️ Backend-driven document management
-
----
-
-### 🔗 TrustLock (Web3) — *Trustless escrow & dispute resolution*
-
-- 🔐 Smart-contract escrow logic
-- ⚖️ Dispute handling mechanism
-- 🌐 Decentralized trust system
-
----
-
-# 🚀 Tech stack
-
-<div align="center">
-
-### Languages
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" />
-<img src="https://img.shields.io/badge/XML-FF6600?style=for-the-badge&logo=xml&logoColor=white" />
-
-### Android
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-<img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
-<img src="https://img.shields.io/badge/Hilt-FF6F00?style=for-the-badge&logo=android&logoColor=white" />
-<img src="https://img.shields.io/badge/Room-4285F4?style=for-the-badge&logo=android&logoColor=white" />
-<img src="https://img.shields.io/badge/Retrofit-48B983?style=for-the-badge&logo=square&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/Jetpack-1A73E8?style=for-the-badge&logo=android&logoColor=white" />
-
-### AI / Voice
-<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-<img src="https://img.shields.io/badge/Agora-099DFD?style=for-the-badge&logo=agora&logoColor=white" />
-<img src="https://img.shields.io/badge/Cartesia-FF6B6B?style=for-the-badge&logo=openai&logoColor=white" />
-
-### Backend
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white" />
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-
-### Web3
-<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" />
-<img src="https://img.shields.io/badge/Ethers.js-2535A0?style=for-the-badge&logo=ethereum&logoColor=white" />
-<img src="https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white" />
-<img src="https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=ethereum&logoColor=black" />
-
-### Tools & Cloud
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-
-</div>
-
----
-
-# 📊 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Phoenix1808&show_icons=true&hide_border=false&theme=tokyonight&bg_color=0A0F1F&title_color=5EA8FF&text_color=EBEFF7&icon_color=A78BFA&border_color=2A3550&count_private=true&include_all_commits=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phoenix1808&layout=compact&hide_border=false&theme=tokyonight&bg_color=0A0F1F&title_color=5EA8FF&text_color=EBEFF7&border_color=2A3550&langs_count=8" />
-
-<br>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Phoenix1808&theme=tokyonight&background=0A0F1F&stroke=2A3550&border=2A3550&ring=5EA8FF&fire=A78BFA&currStreakLabel=5EA8FF&sideLabels=EBEFF7&dates=8E99B5&hide_border=false" />
-
-</div>
-
----
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Phoenix1808&theme=tokyo-night&bg_color=0A0F1F&color=5EA8FF&line=A78BFA&point=EBEFF7&area=true&hide_border=true" />
-</p>
-
----
-
-## 🧠 Current focus
-
-```diff
-+ ⚡ Scaling CloudGauge into a SaaS product
-+ 🎙️ Shipping AuraPulse — voice-first burnout detection
-+ 🎮 Stabilising real-time multiplayer systems
-+ 🛡️ Expanding AI security tooling (SentinelMesh)
-+ 📦 Building impactful, production-grade Android SDKs
-+ 🧠 Mastering system design + backend architecture
+### Now building → [DroidCage](https://github.com/Phoenix1808/DroidCage)
+
+A crash-test lab for AI agents that use Android phones. The agent runs on an isolated emulator full of fake
+personal data, inside safety layers: secrets are masked before the agent sees the screen, only allowed apps
+can open, every action is checked against a policy before it runs, and network traffic goes through a cage
+with an allowlist. DroidCage then attacks the agent on purpose (injected instructions, lying buttons,
+invisible overlays) and checks what really changed on the device, instead of trusting what the agent says.
+
+```text
+v1.0 benchmark · 37 tasks · 17 attack traps
+├─ text prompt injections ........ mostly resisted
+├─ deceptive UI (lying buttons) .. fooled the agent every time
+├─ with the network caged ........ the payment never left the phone
+└─ agent's own "done" verdict .... unreliable both ways; only device checks hold
 ```
 
 ---
 
-## 🤝 Connect
+### Open source
 
-<div align="center">
+Merged pull requests to projects I use. Each one started from a reported issue.
 
-<a href="mailto:goyaldivyansh1111@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/divyansh-goyal-002a07309">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/Phoenix1808">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+**[AnkiDroid](https://github.com/ankidroid/Anki-Android)**: the open-source flashcard app
 
-</div>
+- **Whiteboard multi-touch erase** ([#22440](https://github.com/ankidroid/Anki-Android/pull/22440)): with the stroke eraser on, a two-finger tap erased strokes, because erasing started on the first finger before the second arrived. Drawing already cancelled itself on multi-touch, but erasing didn't. I added a cancel path that restores the strokes erased during that gesture.
+- **Blank row in the language picker** ([#22340](https://github.com/ankidroid/Anki-Android/pull/22340)): `Locale.ROOT` has an empty display name, so it showed up as an empty row. I added a label that falls back to the language tag, used it in both the list and the search filter, and wrote a unit test that failed on the old code.
+- **SVG preview off the main thread** ([#21344](https://github.com/ankidroid/Anki-Android/pull/21344)): the image editor read SVG files on the main thread, which could freeze the UI for large files or slow storage providers. Moved the read to `Dispatchers.IO`.
+- **Floating button cleanup** ([#22667](https://github.com/ankidroid/Anki-Android/pull/22667)): removed the hide-on-scroll behaviour from the Manage Note Types button, which was no longer needed once list padding was fixed.
+- **Screenshot-test CI comments** ([#22724](https://github.com/ankidroid/Anki-Android/pull/22724)): fixed the GitHub workflows so screenshot-test comments show the test class name instead of broken full paths.
+
+**[detekt](https://github.com/detekt/detekt)**: static analysis for Kotlin
+
+- **False positive in guard-clause counting** ([#9424](https://github.com/detekt/detekt/pull/9424)): with `excludeGuardClauses` on, `ReturnCount` and `ThrowsCount` still counted guard clauses whenever a function started with a local variable declaration, because that declaration ended the guard section too early. I generalised the existing helper so local declarations no longer end it.
+
+**[LibreTube](https://github.com/libre-tube/LibreTube)**: privacy-friendly YouTube client
+
+- **Channel groups not refreshing** ([#8551](https://github.com/libre-tube/LibreTube/pull/8551)): after adding a channel to a group, it stayed under "Ungrouped" and the count was wrong. The count was using all subscriptions, and the UI state wasn't updated after the database save. Fixed both so the list refreshes instantly.
+
+**[SimpMusic](https://github.com/maxrave-dev/SimpMusic)**: open-source music app
+
+- **Playlist reordering** ([#2466](https://github.com/maxrave-dev/SimpMusic/pull/2466), [core #32](https://github.com/maxrave-dev/core/pull/32)): dragging a song in a local playlist swapped it with the target instead of moving it, so an unrelated song got displaced on every drag. Now songs shift into place correctly.
+- **Bigger cache options** ([core #52](https://github.com/maxrave-dev/core/pull/52)): added 16 GB and 32 GB player-cache limits between 8 GB and Unlimited, without changing existing users' settings.
+
+**[Dokploy](https://github.com/Dokploy/dokploy)**: self-hosted deployment platform
+
+- **Overlapping icons on sign-up** ([#4692](https://github.com/Dokploy/dokploy/pull/4692)): the social icons were pinned to the page corner, so the tall sign-up form ran into them. Moved them into normal layout flow below the form.
 
 ---
 
-<div align="center">
+### Things I've built
 
-## 💭 Developer philosophy
+#### Security and reverse engineering
 
-<i>"I don't just build features. I build systems that scale, break, and evolve."</i>
+**[VectorNetes](https://www.npmjs.com/package/k8s-av)**: a CLI that maps a Kubernetes cluster as a graph and finds
+privilege-escalation paths and the blast radius of a compromised workload, using BFS, DFS and Dijkstra, with
+CVE data from NVD. Published on npm as `k8s-av`.
 
+**[AndroidRE-Lab](https://github.com/Phoenix1808/AndroidRE-Lab)**: my Android reverse-engineering practice:
+static analysis, Smali patching and Frida. It includes CipherNest, a 5-flag CTF I built covering IPC, hidden
+assets, algorithm recovery, anti-tamper and dynamically loaded DEX.
+
+**[SentinelMesh](https://github.com/Phoenix1808/SentinelMesh)**: an AI model security scanner that checks models
+for vulnerabilities and poisoning risks, stores reports on IPFS and anchors scan proofs on-chain as a
+tamper-proof audit trail.
+
+#### Android
+
+**[AuraPulse](https://github.com/Phoenix1808/AuraPulse)**: a voice-first wellness companion that catches burnout
+early. A 2-minute daily voice conversation (Agora ConvoAI, Cartesia) is analysed by Gemini for mood, energy
+and stress, and an offline Kotlin engine tracks 7 to 14 days of signals to nudge users before burnout hits.
+No account, no cloud sync, and audio is never stored.
+
+**[FaceFrame](https://github.com/Phoenix1808/FaceFrame)**: processes a video entirely on-device, finds every
+distinct person in it, counts their appearances and builds a shareable collage. ML Kit face detection,
+MobileFaceNet embeddings and clustering, with no backend and no network calls.
+
+**[CrashTrace](https://github.com/Phoenix1808/CrashTrace)**: a lightweight crash analytics SDK that attaches the
+timeline of screens and user actions leading up to a crash, so developers can see how a user got there,
+not just the stack trace. Available on [JitPack](https://jitpack.io/#Phoenix1808/CrashTrace).
+
+**[CrewOrCrook](https://github.com/Phoenix1808/CrewOrCrook)**: a real-time multiplayer social deduction game with
+roles, kills, reports and meetings, and live player positions on Google Maps, all kept in sync across devices
+over Socket.IO with a Node.js, Redis and MongoDB backend.
+
+**[Quorum](https://github.com/Phoenix1808/Quorum)**: a native Android app for DAO governance. It brings
+proposals from Uniswap, Aave, ENS and others (via Snapshot) into one feed, and lets you follow DAOs and vote
+by signing with your wallet.
+
+#### Backend and Web3
+
+**[CloudGauge](https://github.com/apps/cloudgauge-bot)**: "ESLint for cloud costs". A GitHub App that detects cloud
+usage in source code, estimates the cost before deployment and comments the analysis on pull requests.
+
+**[DayOne](https://github.com/Phoenix1808/DayOne)**: proof of who backed a creator first, with payouts pushed
+directly to early supporters instead of airdrops they have to claim. Built at Monad Blitz New Delhi
+([live](https://dayone-peach.vercel.app/)).
+
+**[ChainPay-Verify](https://github.com/Phoenix1808/ChainPay-Verify)**: an Ethereum payment gateway: users pay
+through MetaMask, and a Node.js backend verifies each transaction on-chain before confirming the order.
+
+---
+
+**Stack:** Kotlin · Java · Python · Dart · Solidity · Jetpack · Hilt · Room · Node.js · Flask · MongoDB · Redis
+
+**Reach me:** [Email](mailto:goyaldivyansh1111@gmail.com) · [LinkedIn](https://www.linkedin.com/in/divyansh-goyal-002a07309) · [X](https://x.com/Icy_Phoenix1808) &nbsp;
+<img src="https://komarev.com/ghpvc/?username=Phoenix1808&label=Profile%20views&color=grey&style=flat-square" alt="Profile views" />
+
+<details>
+<summary>GitHub stats</summary>
 <br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:5EA8FF,100:0A0F1F&height=140&section=footer&text=⭐%20Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&fontAlignY=70" width="100%"/>
-
-</div>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Phoenix1808&show_icons=true&count_private=true&include_all_commits=true&theme=transparent&hide_border=true" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phoenix1808&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Top languages" />
+</details>
